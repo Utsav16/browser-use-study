@@ -1,3 +1,10 @@
+> **Study copy.** This repository is a snapshot of [browser-use/browser-use](https://github.com/browser-use/browser-use) at commit [`68dd14f`](https://github.com/browser-use/browser-use/commit/68dd14f0b5203a086dac0f50acee6b3322e4bd7f) from 2026-12-16, kept for learning.
+> The code is the work of its original authors and remains under its original licence (MIT, see `LICENSE`).
+> My additions are [`LEARNING.md`](LEARNING.md), [`NOTES.md`](NOTES.md) and this notice, which was added to the top of this README. The upstream CI workflows were removed from this copy.
+> For the maintained project, its full history and its issues, go to the [original repository](https://github.com/browser-use/browser-use).
+
+---
+
 <!-- mcp-name: com.browser-use/browser-use -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/2ccdb752-22fb-41c7-8948-857fc1ad7e24">
